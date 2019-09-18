@@ -1,7 +1,7 @@
 There are many plugins that can be found on [NuGet.org][https://www.nuget.org/], but we have selected some of the most popular plugins that you use in your apps today!
 
- - [Popular][#popular-plugins]
- - [Data Caching & Databases][#data-caching---databases]
+ - [Popular](#popular-plugins)
+ - [Data Caching & Databases](#data-caching--databases)
 
 ## Popular Plugins
 
