@@ -1,3 +1,8 @@
+
+Plugins for Xamarin are community built NuGet and Components that add cross-platform functionality or abstracts platform specific functionality to a common API. These are both completely cross-platform and extremely small (i.e., they do 1 or 2 things really well with minimal-to-no dependencies). The Plugin API can be accessed on each platform, however, you will most likely only use the common API in a Portable Class Library or Shared Code project.
+
+**Notice**: Plugins for Xamarin featured here are produced by the amazing open source community of Xamarin developers. Xamarin does not provide official support for these plugins, please contact their creator with any issues.
+
 There are many plugins that can be found on [NuGet.org](https://www.nuget.org/), but we have selected some of the most popular plugins that you use in your apps today!
 
  - [Popular](#popular-plugins)
