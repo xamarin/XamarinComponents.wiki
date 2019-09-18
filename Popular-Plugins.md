@@ -1,7 +1,11 @@
-There are many plugins that can be found on [NuGet.org][https://www.nuget.org/], but we have selected some of the most popular plugins that you use in your apps today!
+There are many plugins that can be found on [NuGet.org](https://www.nuget.org/), but we have selected some of the most popular plugins that you use in your apps today!
 
  - [Popular](#popular-plugins)
  - [Data Caching & Databases](#data-caching--databases)
+
+In addition to this list, the folks in the community have also compiled a list of some of the awesome cross-platform libraries out there:
+
+ - [XamSome/Awesome-Xamarin](https://github.com/XamSome/awesome-xamarin)
 
 ## Popular
 
