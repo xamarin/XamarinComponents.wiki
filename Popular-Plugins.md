@@ -3,7 +3,7 @@ There are many plugins that can be found on [NuGet.org][https://www.nuget.org/],
  - [Popular](#popular-plugins)
  - [Data Caching & Databases](#data-caching--databases)
 
-## Popular Plugins
+## Popular
 
 |Name|Description|NuGet|Docs & Source|Creator|
 | ------------------- | --------------------------------- | :-----------: | :-----------: |-------------------- |
